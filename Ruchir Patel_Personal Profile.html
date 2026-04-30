@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruchir Patel — Profile</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap');
+:root{--clay:#4a3f35;--bark:#6b5d4f;--gold:#c4956a;--sand:#e8ddd0;--cream:#faf7f2;--warm:#f5efe6;--text:#3a3530;--muted:#8a7e72;--teal:#6b8fa8;--sage:#8a9e82}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Outfit',sans-serif;background:var(--cream);color:var(--text);overflow-x:hidden}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.fade-up{animation:fadeUp .8s ease forwards;opacity:0}
+.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}.d4{animation-delay:.4s}.d5{animation-delay:.5s}.d6{animation-delay:.6s}.d7{animation-delay:.7s}
+
+.hero{background:linear-gradient(135deg,var(--clay) 0%,var(--bark) 40%,var(--gold) 100%);min-height:400px;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50%;right:-20%;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(196,149,106,.15) 0%,transparent 70%);animation:float 8s ease-in-out infinite}
+.hero-content{max-width:900px;margin:0 auto;padding:50px 50px;position:relative;z-index:1}
+.hero-label{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:14px;font-weight:500}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:700;color:#fff;line-height:1.1;margin-bottom:10px}
+.hero-title{font-size:17px;font-weight:300;color:var(--sand);letter-spacing:1px;margin-bottom:20px}
+.hero-meta{display:flex;gap:24px;flex-wrap:wrap}
+.hero-meta-item{display:flex;align-items:center;gap:7px;font-size:12px;color:rgba(255,255,255,.7);font-weight:300}
+.hero-quote{margin-top:28px;padding:14px 22px;background:rgba(255,255,255,.08);border-left:3px solid var(--gold);border-radius:0 8px 8px 0}
+.hero-quote p{font-family:'Cormorant Garamond',serif;font-size:16px;font-style:italic;color:rgba(255,255,255,.9);line-height:1.6}
+.main{max-width:900px;margin:0 auto;padding:0 50px 50px}
+.section{margin-top:42px}
+.section-header{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.section-icon{width:40px;height:40px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--clay)}
+.section-line{height:2px;background:linear-gradient(90deg,var(--gold),transparent);margin-top:3px}
+.card{background:#fff;border-radius:14px;padding:24px;margin-bottom:14px;box-shadow:0 2px 14px rgba(74,63,53,.05);border:1px solid rgba(232,221,208,.6);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-2px);box-shadow:0 6px 28px rgba(74,63,53,.08)}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.info-item{padding:14px 18px;background:var(--warm);border-radius:10px;transition:background .3s}
+.info-item:hover{background:var(--sand)}
+.info-label{font-size:9px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);margin-bottom:3px;font-weight:600}
+.info-value{font-size:13px;font-weight:500;color:var(--clay);line-height:1.4}
+.timeline{position:relative;padding-left:30px}
+.timeline::before{content:'';position:absolute;left:6px;top:4px;bottom:4px;width:2px;background:linear-gradient(to bottom,var(--gold),var(--sand));border-radius:2px}
+.timeline-item{position:relative;margin-bottom:20px}
+.timeline-item::before{content:'';position:absolute;left:-26px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--gold);border:3px solid var(--cream);box-shadow:0 0 0 2px var(--gold)}
+.timeline-year{font-size:11px;font-weight:700;color:var(--gold);letter-spacing:1px;margin-bottom:3px}
+.timeline-title{font-size:14px;font-weight:600;color:var(--clay);margin-bottom:3px}
+.timeline-desc{font-size:12px;color:var(--muted);line-height:1.6}
+.values-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.value-card{background:#fff;border-radius:12px;padding:20px;border:1px solid var(--sand);transition:all .3s;position:relative;overflow:hidden}
+.value-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 6px 20px rgba(74,63,53,.08)}
+.value-card .vc-icon{font-size:22px;margin-bottom:8px}
+.value-card h4{font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:700;color:var(--clay);margin-bottom:5px}
+.value-card p{font-size:11px;color:var(--muted);line-height:1.6}
+.seva-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seva-card{background:#fff;border-radius:12px;padding:20px;border:1px solid var(--sand);transition:all .3s}
+.seva-card:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(74,63,53,.08)}
+.seva-badge{display:inline-block;padding:2px 10px;border-radius:16px;font-size:9px;font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}
+.seva-card h4{font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:700;color:var(--clay);margin-bottom:6px}
+.seva-card p{font-size:11px;color:var(--muted);line-height:1.6}
+.seva-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.seva-tag{padding:2px 8px;background:var(--warm);border-radius:5px;font-size:9px;color:var(--bark);font-weight:500}
+.strength-item{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--warm)}
+.strength-item:last-child{border-bottom:none}
+.strength-icon{font-size:20px;width:36px;text-align:center;flex-shrink:0}
+.strength-content{flex:1}
+.strength-name{font-size:13px;font-weight:600;color:var(--clay);margin-bottom:2px}
+.strength-desc{font-size:11px;color:var(--muted);line-height:1.5}
+.role-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.role-chip{padding:10px 14px;background:var(--warm);border-radius:8px;font-size:11px;font-weight:500;color:var(--bark);text-align:center;transition:all .3s;border:1px solid transparent}
+.role-chip:hover{background:var(--sand);border-color:var(--gold)}
+.interest-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.interest-card{text-align:center;padding:16px 10px;background:#fff;border-radius:12px;border:1px solid var(--sand);transition:all .3s}
+.interest-card:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(74,63,53,.06);border-color:var(--gold)}
+.interest-card .ii{font-size:26px;margin-bottom:6px}
+.interest-card h5{font-size:11px;font-weight:600;color:var(--clay);margin-bottom:3px}
+.interest-card p{font-size:9px;color:var(--muted)}
+.link-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.link-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:var(--clay);color:#fff;border-radius:8px;font-size:11px;font-weight:500;text-decoration:none;transition:all .3s;font-family:'Outfit',sans-serif}
+.link-btn:hover{background:var(--bark);transform:translateY(-1px)}
+.skill-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.skill-tag{padding:4px 12px;background:var(--warm);border-radius:20px;font-size:10px;font-weight:500;color:var(--bark);border:1px solid var(--sand);transition:all .3s}
+.skill-tag:hover{background:var(--sand);border-color:var(--gold)}
+.footer{text-align:center;padding:28px 50px;font-size:10px;color:var(--muted);border-top:1px solid var(--sand);margin-top:36px}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="hero-label fade-up d1">Profile</div>
+    <h1 class="fade-up d2">Ruchir Patel</h1>
+    <div class="hero-title fade-up d3">HR Manager — Operations · Writer · Creator · Storyteller</div>
+    <div class="hero-meta fade-up d4">
+      <div class="hero-meta-item"><span>🙏</span> BAPS Swaminarayan Sanstha</div>
+      <div class="hero-meta-item"><span>📍</span> North Brunswick, NJ</div>
+      <div class="hero-meta-item"><span>📅</span> 17+ Years of Seva</div>
+      <div class="hero-meta-item"><span>🏛</span> Edison Mandir</div>
+    </div>
+    <div class="hero-quote fade-up d5">
+      <p>Living with the awareness of our true, eternal identity — giving 100% to the work, then surrendering the outcomes to God and Pragat Satpurush. Seeing the divine in everyone we serve.</p>
+    </div>
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- PERSONAL -->
+  <div class="section fade-up d1">
+    <div class="section-header">
+      <div class="section-icon" style="background:linear-gradient(135deg,#e8ddd0,#f5efe6)">👤</div>
+      <div><div class="section-title">Personal</div><div class="section-line" style="width:100px"></div></div>
+    </div>
+    <div class="info-grid">
+      <div class="info-item"><div class="info-label">Full Name</div><div class="info-value">Ruchir Patel</div></div>
+      <div class="info-item"><div class="info-label">Age</div><div class="info-value">43 years</div></div>
+      <div class="info-item"><div class="info-label">Family</div><div class="info-value">Father of Akshar (17) & Tapasya (13)</div></div>
+      <div class="info-item"><div class="info-label">Residence</div><div class="info-value">North Brunswick, NJ</div></div>
+      <div class="info-item"><div class="info-label">Education</div><div class="info-value">Diploma in Mechanical Engineering, VV Nagar, Gujarat</div></div>
+      <div class="info-item"><div class="info-label">In USA Since</div><div class="info-value">2008</div></div>
+    </div>
+  </div>
+
+  <!-- SATSANG JOURNEY -->
+  <div class="section fade-up d2">
+    <div class="section-header">
+      <div class="section-icon" style="background:linear-gradient(135deg,#c4956a33,#c4956a11)">🙏</div>
+      <div><div class="section-title">Satsang Journey</div><div class="section-line" style="width:140px"></div></div>
+    </div>
+    <div class="card">
+      <div class="timeline">
+        <div class="timeline-item"><div class="timeline-year">FROM BIRTH</div><div class="timeline-title">Satsang from Birth</div><div class="timeline-desc">Born into Satsang. Spiritual values and identity rooted from the earliest years.</div></div>
+        <div class="timeline-item"><div class="timeline-year">VV NAGAR</div><div class="timeline-title">APC Vidyanagar</div><div class="timeline-desc">Stayed at APC during Diploma studies. This period significantly enriched and deepened his Satsang, creating a lasting foundation.</div></div>
+        <div class="timeline-item"><div class="timeline-year">4 YEARS · AHMEDABAD</div><div class="timeline-title">Seva with P. Rushiraj Swami</div><div class="timeline-desc">Served under P. Rushiraj Swami for four years — a formative period of dedicated spiritual service and growth.</div></div>
+        <div class="timeline-item"><div class="timeline-year">LAABH OF SATPURUSH</div><div class="timeline-title">Personal Blessings</div><div class="timeline-desc">Received multiple personal laabh of Satpurush during Vidyanagar and Ahmedabad, strengthening jodan with Maharaj and Swami.</div></div>
+        <div class="timeline-item"><div class="timeline-year">2008 — PRESENT</div><div class="timeline-title">USA · Edison Mandir</div><div class="timeline-desc">Associated with Edison Mandir for Satsang sabha and seva. Continuing the journey with the same devotion.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CORE VALUES -->
+  <div class="section fade-up d3">
+    <div class="section-header">
+      <div class="section-icon" style="background:linear-gradient(135deg,#6b8fa822,#6b8fa811)">✦</div>
+      <div><div class="section-title">Values & Samjan I Live By</div><div class="section-line" style="width:200px"></div></div>
+    </div>
+    <div class="values-grid">
+      <div class="value-card">
+        <div style="position:absolute;top:0;left:0;width:4px;height:100%;background:var(--gold);border-radius:4px 0 0 4px"></div>
+        <div class="vc-icon">🙏</div>
+        <h4>Kartaharta Panu</h4>
+        <p>Living with awareness of our true, eternal (Akshar) identity. Giving everything — 100% — to the work, then surrendering the outcomes to God and Pragat Satpurush's plan. This is the foundation of inner peace and meaningful seva.</p>
+      </div>
+      <div class="value-card">
+        <div style="position:absolute;top:0;left:0;width:4px;height:100%;background:var(--teal);border-radius:4px 0 0 4px"></div>
+        <div class="vc-icon">👁</div>
+        <h4>Divyabhav</h4>
+        <p>Seeing the divine in every person. This isn't just a spiritual concept — it's a daily practice that shapes every employee interaction, every conflict resolution, every conversation. Approaching everyone with dignity, empathy, and genuine care.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SATSANG SEVAS -->
+  <div class="section fade-up d4">
+    <div class="section-header">
+      <div class="section-icon" style="background:linear-gradient(135deg,#8a9e8222,#8a9e8211)">🎭</div>
+      <div><div class="section-title">Satsang Sevas</div><div class="section-line" style="width:130px"></div></div>
+    </div>
+    <div class="seva-grid">
+      <div class="seva-card">
+        <div class="seva-badge" style="background:#6b8fa818;color:var(--teal)">10+ Years</div>
+        <h4>Zone Coordinator Karyakar</h4>
+        <p>Lead karyakar for local Satsang zone coordination — organizing sabhas, managing volunteers, and ensuring consistent Satsang activities across the zone.</p>
+        <div class="seva-tags"><span class="seva-tag">Edison Mandir</span><span class="seva-tag">Zone Leadership</span></div>
+      </div>
+      <div class="seva-card">
+        <div class="seva-badge" style="background:#c4956a18;color:var(--gold)">10+ Years</div>
+        <h4>Stage Performances — Lead Karyakar</h4>
+        <p>Writer, actor, and director. Lead karyakar for all performances, dramas, and skits at Edison Mandir Stage. Bringing stories to life that inspire and deepen Satsang.</p>
+        <div class="seva-tags"><span class="seva-tag">Writing</span><span class="seva-tag">Acting</span><span class="seva-tag">Directing</span><span class="seva-tag">Edison Mandir</span></div>
+      </div>
+      <div class="seva-card">
+        <div class="seva-badge" style="background:#8a9e8218;color:var(--sage)">National</div>
+        <h4>Walkathon Launch Skits</h4>
+        <p>Produced national Walkathon Launch Skits for P. Vivekmurti Swami — full content flow from scriptwriting, to voiceover, to editing and final delivery.</p>
+        <div class="seva-tags"><span class="seva-tag">P. Vivekmurti Swami</span><span class="seva-tag">Content Creation</span><span class="seva-tag">National</span></div>
+      </div>
+      <div class="seva-card">
+        <div class="seva-badge" style="background:#4a3f3518;color:var(--clay)">National</div>
+        <h4>National Drama Recording Team</h4>
+        <p>Part of the national drama recording team based in Cherry Hill. Appeared in many major dramas — contributing both performance and creative direction.</p>
+        <div class="seva-tags"><span class="seva-tag">Cherry Hill</span><span class="seva-tag">Performance</span><span class="seva-tag">Recording</span></div>
+      </div>
+      <div class="seva-card">
+        <div class="seva-badge" style="background:#6b8fa818;color:var(--teal)">Ongoing</div>
+        <h4>Sabha Team Karyakar</h4>
+        <p>Serving as Sabha Team Karyakar at Edison Mandir. Designing cinematic backdrops for Mandir events and supporting sabha presentation needs.</p>
+        <div class="seva-tags"><span class="seva-tag">Sabha Team</span><span class="seva-tag">Backdrop Design</span><span class="seva-tag">Edison Mandir</span></div>
+      </div>
+      <div class="seva-card">
+        <div class="seva-badge" style="background:#c4956a18;color:var(--gold)">Ongoing</div>
+        <h4>Katha Sevak</h4>
+        <p>Serving as Katha Sevak in the Edison Mandal Parasabha network — sharing and narrating spiritual stories and kathas.</p>
+        <div class="seva-tags"><span class="seva-tag">Edison Mandal</span><span class="seva-tag">Parasabha</span><span class="seva-tag">Katha</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL JOURNEY -->
+  <div class="section fade-up d5">
+    <div class="section-header">
+      <div class="section-icon" style="background:linear-gradient(135deg,#4a3f3518,#4a3f3508)">💼</div>
+      <div><div class="section-title">Professional Journey</div><div class="section-line" style="width:170px"></div></div>
+    </div>
+    <div class="card">
+      <div class="timeline">
+        <div class="timeline-item"><div class="timeline-year">2008 — 2016</div><div class="timeline-title">Shayona Operations</div><div class="timeline-desc">Joined BAPS operations in the Shayona division. Built deep operational understanding of the organization's entities and culture.</div></div>
+        <div class="timeline-item"><div class="timeline-year">2016</div><div class="timeline-title">Transition to HR</div><div class="timeline-desc">Moved to HR to rebuild trust — the department was facing staff dissatisfaction. Quickly restored confidence through a people-first, Divyabhav-driven approach.</div></div>
+        <div class="timeline-item"><div class="timeline-year">2016</div><div class="timeline-title">Data Modernization</div><div class="timeline-desc">Self-taught MS Access; migrated all Excel-based HR and immigration tracking to a structured database.</div></div>
+        <div class="timeline-item"><div class="timeline-year">2017 — 2018</div><div class="timeline-title">Digital Performance Reviews</div><div class="timeline-desc">Digitalized paper-based reviews using no-code automation (Zapier + Typeform).</div></div>
+        <div class="timeline-item"><div class="timeline-year">2019 — 2020</div><div class="timeline-title">Immigration Compliance Dashboard</div><div class="timeline-desc">Built R-1 visa tracking system in Power BI — zero missed filing deadlines.</div></div>
+        <div class="timeline-item"><div class="timeline-year">2024 — 2026</div><div class="timeline-title">Performance Review Reform</div><div class="timeline-desc">Led 15+ month reform with external CHROs. Designed the 60/30/10 framework now rolling out organization-wide.</div></div>
+        <div class="timeline-item"><div class="timeline-year">2025 — PRESENT</div><div class="timeline-title">AI & Automation</div><div class="timeline-desc">Deep investment in AI tools for workflow automation, analytics, content creation, and presentation design.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CORE STRENGTHS -->
+  <div class="section fade-up d6">
+    <div class="section-header">
+      <div class="section-icon" style="background:linear-gradient(135deg,#c4956a22,#c4956a11)">⚡</div>
+      <div><div class="section-title">Core Strengths</div><div class="section-line" style="width:140px"></div></div>
+    </div>
+    <div class="card">
+      <div class="strength-item"><div class="strength-icon">❤️</div><div class="strength-content"><div class="strength-name">People & Relationships</div><div class="strength-desc">Natural empathy rooted in Divyabhav. Rebuilt HR's reputation from dissatisfaction to trust through genuine care.</div></div></div>
+      <div class="strength-item"><div class="strength-icon">🛠</div><div class="strength-content"><div class="strength-name">Self-Taught Technical Innovation</div><div class="strength-desc">MS Access, Zapier, Typeform, Power BI, AI — repeatedly identified gaps and taught himself the tools to solve them.</div></div></div>
+      <div class="strength-item"><div class="strength-icon">📊</div><div class="strength-content"><div class="strength-name">Data & Analytics</div><div class="strength-desc">Turning raw data into insights. Immigration dashboards, workforce analytics, management reporting — all built from scratch.</div></div></div>
+      <div class="strength-item"><div class="strength-icon">🎭</div><div class="strength-content"><div class="strength-name">Creative Communication</div><div class="strength-desc">Writer, actor, director. 10 years of stage leadership translating into compelling training, clear presentations, and communications that resonate.</div></div></div>
+      <div class="strength-item"><div class="strength-icon">🏛</div><div class="strength-content"><div class="strength-name">Institutional Knowledge</div><div class="strength-desc">17+ years spanning Shayona, HR, immigration, benefits, religious workforce. Deep relationships with Regional Saints and karyakars.</div></div></div>
+      <div class="strength-item"><div class="strength-icon">🤝</div><div class="strength-content"><div class="strength-name">Employee Service Excellence</div><div class="strength-desc">Every request is a priority — policy questions, benefits, conflict resolution. Patient, diligent, always responsive.</div></div></div>
+    </div>
+  </div>
+
+  <!-- CURRENT ROLE -->
+  <div class="section fade-up d7">
+    <div class="section-header">
+      <div class="section-icon" style="background:linear-gradient(135deg,#6b5d4f22,#6b5d4f11)">📋</div>
+      <div><div class="section-title">Current Role at BAPS</div><div class="section-line" style="width:160px"></div></div>
+    </div>
+    <div class="card" style="padding:22px">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:8px">
+        <div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:700;color:var(--clay)">HR Manager — Operations</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">BAPS Swaminarayan Sanstha · NAHQ · Robbinsville, NJ</div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <span style="padding:3px 12px;background:var(--warm);border-radius:8px;font-size:10px;font-weight:600;color:var(--bark)">270+ Employees</span>
+          <span style="padding:3px 12px;background:var(--warm);border-radius:8px;font-size:10px;font-weight:600;color:var(--bark)">40+ Locations</span>
+          <span style="padding:3px 12px;background:var(--warm);border-radius:8px;font-size:10px;font-weight:600;color:var(--bark)">20+ States</span>
+        </div>
+      </div>
+      <div class="role-grid">
+        <div class="role-chip">Recruitment & Onboarding</div>
+        <div class="role-chip">Payroll Coordination</div>
+        <div class="role-chip">Benefits & Enrollment</div>
+        <div class="role-chip">Employee Relations</div>
+        <div class="role-chip">Performance Management</div>
+        <div class="role-chip">PTO & Leave</div>
+        <div class="role-chip">ADP Administration</div>
+        <div class="role-chip">Supervisor Training</div>
+        <div class="role-chip">Policy Development</div>
+        <div class="role-chip">Offboarding</div>
+        <div class="role-chip">Analytics & Reporting</div>
+        <div class="role-chip">Compliance (Coordinated)</div>
+      </div>
+      <div style="margin-top:14px;padding:12px 16px;background:var(--warm);border-radius:8px;border-left:3px solid var(--gold);font-size:11px;color:var(--clay);line-height:1.6">
+        <strong>Reports to:</strong> Yagneshbhai Patel&nbsp;&nbsp;·&nbsp;&nbsp;
+        <strong>Team:</strong> Ninad Dave (Immigration)&nbsp;&nbsp;·&nbsp;&nbsp;
+        <strong>Payroll:</strong> Rajesh Joshi (Accounting)&nbsp;&nbsp;·&nbsp;&nbsp;
+        <strong>Compliance:</strong> Salil Solanki (Corporate Affairs)<br>
+        <strong>Schedule:</strong> Mon–Thu on-site (flex 7:45AM–5:15PM) · Fri work from home
+      </div>
+    </div>
+  </div>
+
+  <!-- PASSIONS & INTERESTS -->
+  <div class="section fade-up d7">
+    <div class="section-header">
+      <div class="section-icon" style="background:linear-gradient(135deg,#8a9e8222,#8a9e8211)">🌿</div>
+      <div><div class="section-title">Passions & Interests</div><div class="section-line" style="width:160px"></div></div>
+    </div>
+    <div class="interest-grid">
+      <div class="interest-card"><div class="ii">🏔</div><h5>Nature & Outdoors</h5><p>Kayaking, hiking, camping — a deep love for the natural world</p></div>
+      <div class="interest-card"><div class="ii">🧠</div><h5>Self Mastery</h5><p>Continuous personal growth and inner development</p></div>
+      <div class="interest-card"><div class="ii">✍️</div><h5>Storytelling</h5><p>@eternalruchir — writing stories that connect and inspire</p></div>
+      <div class="interest-card"><div class="ii">🤖</div><h5>AI Content Creator</h5><p>@eternalakshar — creating with AI tools</p></div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <div style="font-size:13px;font-weight:600;color:var(--clay);margin-bottom:4px">🎨 Creative & Design Skills</div>
+      <div style="font-size:11px;color:var(--muted);margin-bottom:10px">Graphic designer. Cinematic backdrop designer for Edison Mandir events. AI-powered content creator.</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Canva</span>
+        <span class="skill-tag">Claude AI</span>
+        <span class="skill-tag">Google Gemini</span>
+        <span class="skill-tag">Google AI Suite</span>
+        <span class="skill-tag">NotebookLM</span>
+        <span class="skill-tag">Google Flow</span>
+        <span class="skill-tag">Power BI</span>
+        <span class="skill-tag">Zapier</span>
+        <span class="skill-tag">ADP WorkforceNow</span>
+        <span class="skill-tag">MS Access</span>
+        <span class="skill-tag">Graphic Design</span>
+        <span class="skill-tag">Video Editing</span>
+        <span class="skill-tag">Voiceover</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="font-size:13px;font-weight:600;color:var(--clay);margin-bottom:4px">🏡 Airbnb Superhost</div>
+      <div style="font-size:11px;color:var(--muted);line-height:1.6">Superhost on Airbnb with stellar reviews from guests — bringing the same care and hospitality to every interaction.</div>
+    </div>
+
+    <!-- Links -->
+    <div class="link-row">
+      <a href="https://www.instagram.com/eternalruchir?igsh=c2RoMDJ1MTFvZ3Vj&utm_source=qr" target="_blank" class="link-btn">📸 @eternalruchir</a>
+      <a href="https://www.instagram.com/eternalakshar?igsh=MWhiOXRlc2VjdmF4cg%3D%3D&utm_source=qr" target="_blank" class="link-btn" style="background:var(--bark)">🤖 @eternalakshar</a>
+      <a href="https://www.airbnb.com/rooms/761509690769762116?guests=1&adults=1&s=67&unique_share_id=5b18e4af-a701-4201-8666-f653feaaddde" target="_blank" class="link-btn" style="background:var(--gold)">🏡 Airbnb Listing</a>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">BAPS Swaminarayan Sanstha · Human Resources Department · Robbinsville, NJ · Confidential</div>
+</body>
+</html>
